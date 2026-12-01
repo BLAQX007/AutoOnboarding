@@ -2,7 +2,7 @@
 
 A lightweight Identity & Access Management (IAM) and Role-Based Access Control (RBAC) automation tool built for IT Help Desk and Service Desk operations. 
 
-*(Save your dashboard screenshot as screenshot.png in this folder so GitHub displays it here automatically.)* 
+ 
 
 #### What Problem It Solves
 
@@ -34,10 +34,6 @@ AutoOnboarding/
 ├── requirements.txt    # Python dependencies
 └── screenshot.png      # Admin console preview
 
-Use code with caution.
-
-Copy code text to clipboard.
-
 #### Tech Stack
 
 * **Backend:** Python 3.12, FastAPI, Uvicorn
@@ -53,9 +49,6 @@ cd autoonboard
 python -m pip install -r requirements.txt
 python -m uvicorn app:app --reload
 
-Use code with caution.
-
-Copy code text to clipboard.
 
 * **Admin Console:** Open http://127.0.0.1:8000
 * **API Docs (Swagger UI):** Open http://127.0.0.1:8000/docs
