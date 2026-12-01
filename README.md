@@ -1,8 +1,6 @@
 #### AutoOnboard — Zero-Touch IAM Provisioning & Security Offboarding Engine
 
 A lightweight Identity & Access Management (IAM) and Role-Based Access Control (RBAC) automation tool built for IT Help Desk and Service Desk operations. 
-<img width="1366" height="768" alt="LOG SCREENSHOT" src="https://github.com/user-attachments/assets/b3270a3a-4fe5-43b8-b552-56c137e1ec66" />
-
 
  
 
@@ -36,6 +34,7 @@ AutoOnboarding/
 ├── requirements.txt    # Python dependencies
 └── screenshot.png      # Admin console preview
 
+
 #### Tech Stack
 
 * **Backend:** Python 3.12, FastAPI, Uvicorn
@@ -46,8 +45,8 @@ AutoOnboarding/
 
 bash
 
-git clone https://github.com/YOUR_USERNAME/autoonboard.git
-cd autoonboard
+git clone https://github.com/BLAQX007/AutoOnboarding.git
+cd AutoOnboarding
 python -m pip install -r requirements.txt
 python -m uvicorn app:app --reload
 
