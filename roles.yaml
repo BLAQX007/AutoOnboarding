@@ -1,0 +1,41 @@
+departments:
+  Engineering:
+    ad_groups:
+      - "SG-All-Staff"
+      - "SG-VPN-Users"
+      - "SG-GitHub-Enterprise"
+      - "SG-AWS-ReadOnly"
+    licenses:
+      - "Microsoft 365 E3"
+      - "JetBrains All Products"
+    ou_path: "OU=Engineering,OU=Staff,DC=corp,DC=local"
+
+  Sales:
+    ad_groups:
+      - "SG-All-Staff"
+      - "SG-VPN-Users"
+      - "SG-CRM-Users"
+    licenses:
+      - "Microsoft 365 Business Standard"
+      - "Salesforce Enterprise"
+    ou_path: "OU=Sales,OU=Staff,DC=corp,DC=local"
+
+  Finance:
+    ad_groups:
+      - "SG-All-Staff"
+      - "SG-Finance-Shares"
+      - "SG-ERP-Access"
+    licenses:
+      - "Microsoft 365 E3"
+      - "NetSuite"
+    ou_path: "OU=Finance,OU=Staff,DC=corp,DC=local"
+
+  IT Support:
+    ad_groups:
+      - "SG-All-Staff"
+      - "SG-VPN-Users"
+      - "SG-HelpDesk-Admins"
+      - "SG-LAPS-Readers"
+    licenses:
+      - "Microsoft 365 E5"
+    ou_path: "OU=IT,OU=Staff,DC=corp,DC=local"
