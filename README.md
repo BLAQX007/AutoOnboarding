@@ -2,7 +2,9 @@
 
 A lightweight Identity & Access Management (IAM) and Role-Based Access Control (RBAC) automation tool built for IT Help Desk and Service Desk operations.
 
-![AutoOnboard Admin Console](screenshot.png)
+![AutoOnboard Admin Console]
+<img width="1366" height="768" alt="LOG SCREENSHOT" src="https://github.com/user-attachments/assets/cb465374-7a5e-4ce3-bb53-5a428f794882" />
+
 
 ## What Problem It Solves
 
